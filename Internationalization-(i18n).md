@@ -17,7 +17,7 @@ Edit the `config/application.rb` file to add the new locale code to `available_l
 # config/application.rb
 config.i18n.available_locales = %i[fr en es de it] # <== Here
 
-config.i18n_languages = {
+config.i18n_human_languages = {
   fr: 'Français',
   en: 'English',
   es: 'Español',
