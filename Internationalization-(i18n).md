@@ -11,7 +11,7 @@ Pull requests are welcome to add support for more languages!
 
 ## 1. Add the language to the list of allowed locales
 
-Edit the `config/application.rb` file to add the new locale code to `available_locales` and the language name in the `i18n_languages` config (in this case italian):
+Edit the `config/application.rb` file to add the new locale code to `available_locales` and the language name in the `i18n_human_languages` config (in this case italian):
 
 ```ruby
 # config/application.rb
