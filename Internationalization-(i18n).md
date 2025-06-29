@@ -95,9 +95,9 @@ def show
 end
 ```
 
-## 7. Add related RSpec request specs (recommended)
+## 7. Run RSpec specs (recommended)
 
-Run the test suite with `$ bin/rspec` to test the new routes and identify potential missing translations keys.
+Run the test suite with `$ RAISE_I18N=true bin/rspec` to test the new routes and identify potential missing translations keys.
 
 ---
 
