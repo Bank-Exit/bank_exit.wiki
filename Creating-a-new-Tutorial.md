@@ -1,4 +1,4 @@
-This guide explains how to register a new tutorial in the application. See the **Editing a Site Article** guide for more information about editing tutorial content.
+This guide explains how to register a new tutorial in the application. See the [Editing an existing Tutorial](https://github.com/Bank-Exit/bank_exit/wiki/Editing-an-existing-Tutorial) guide for more information about editing tutorial content.
 
 Tutorial metadata is stored in:
 
