@@ -1,59 +1,66 @@
-This guide explains how to edit the content of an article on the site. See the [Creating a new Tutorial](https://github.com/Bank-Exit/bank_exit/wiki/Creating-a-new-Tutorial) guide for more information about editing tutorial content.
+# Editing an existing Tutorial
 
-## 1. Locate the article file
+This guide explains how to edit the content of an existing tutorial.
 
-Each article is identified by a **slug**, for example `crash-course`.
+To create a new tutorial, including its metadata, see the [Creating a new Tutorial](https://github.com/Bank-Exit/bank_exit/wiki/Creating-a-new-Tutorial) guide.
 
-The directory name is the **underscored slug**:
+## Tutorial structure
 
-| Slug              | Directory         |
+Tutorial content is stored in localized Markdown files:
+
+```text
+app/views/tutorials/<underscored_identifier>/show.<locale>.html.md
+```
+
+Each locale has its own file.
+
+Example:
+
+```text
+app/views/tutorials/crash_course/show.en.html.md
+app/views/tutorials/crash_course/show.fr.html.md
+```
+
+---
+
+## 1. Locate the tutorial
+
+Each tutorial is identified by its `identifier` (also called its slug).
+
+The directory name is the underscored version of the identifier.
+
+| Identifier        | Directory         |
 | ----------------- | ----------------- |
 | `crash-course`    | `crash_course`    |
 | `getting-started` | `getting_started` |
 
-The article files are located at:
-
-```text
-app/views/tutorials/<underscored_slug>/show.<locale>.html.md
-```
-
 For example:
 
 ```text
-app/views/tutorials/crash_course/show.fr.html.md
 app/views/tutorials/crash_course/show.en.html.md
 ```
 
-## 2. Update all translations
+---
 
-Each locale has its own Markdown file.
+## 2. Update every translation
 
-When making changes, remember to update all available locales to keep the documentation consistent.
+Each language has its own Markdown file.
 
-## 3. Markdown syntax
+Whenever you modify a tutorial, update every available translation to keep the documentation consistent.
 
-Articles are written in Markdown and rendered using the Ruby gem **CommonMarker**.
-
-The following GitHub-style admonitions are supported:
-
-- `NOTE`
-- `TIP`
-- `IMPORTANT`
-- `WARNING`
-- `CAUTION`
-
-Example:
-
-```markdown
 > [!TIP]
-> You can use admonitions to highlight important information.
-```
+> The tutorial identifier must remain identical across all locales. Only the Markdown content should differ.
 
-## 4. Preview your changes
+---
 
-[!WARNING]
-Some Markdown templates contain embedded Ruby code or Rails-generated images. As a result, they cannot be previewed correctly in a Markdown editor or directly on GitHub.
+## 3. Preview your changes
 
-To verify the final rendering, run the Rails server and open the article in your browser.
+> [!WARNING]
+> Some templates contain embedded Ruby code or Rails-generated content. As a result, they cannot always be rendered correctly by Markdown editors or on GitHub.
 
-This is the only way to ensure the rendered page matches what users will see.
+To verify the final rendering:
+
+1. Start the Rails application.
+2. Open the tutorial in your browser.
+
+This is the only reliable way to preview the page exactly as users will see it.
